@@ -1,13 +1,13 @@
 class Godharness < Formula
   desc "Agent-context and documentation-governance framework"
   homepage "https://github.com/tomerwave/godharness"
-  version "0.1.8"
+  version "0.1.9"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/tomerwave/godharness/releases/download/v0.1.8/godharness-aarch64-apple-darwin.tar.gz"
-      sha256 "0d1c5aa2498fe95411615f1c659d8c6f911fb47348369b9b917eee9791ea705d"
+      url "https://github.com/tomerwave/godharness/releases/download/v0.1.9/godharness-aarch64-apple-darwin.tar.gz"
+      sha256 "edc11c06b6de31550516c81b0e281485453068818972677aaee25051e338b1f5"
 
       define_method(:install) do
         bin.install "godharness"
@@ -15,8 +15,8 @@ class Godharness < Formula
     end
 
     if Hardware::CPU.intel?
-      url "https://github.com/tomerwave/godharness/releases/download/v0.1.8/godharness-x86_64-apple-darwin.tar.gz"
-      sha256 "527ea5233fb4b7bdcc9c84032a4946810075d864dee2dd93f7f2c43605d474d8"
+      url "https://github.com/tomerwave/godharness/releases/download/v0.1.9/godharness-x86_64-apple-darwin.tar.gz"
+      sha256 "6dcd85ed74b5b690073d761bafd8ccdbe9a2880fadaa79e2c1b47d5578ed92e3"
 
       define_method(:install) do
         bin.install "godharness"

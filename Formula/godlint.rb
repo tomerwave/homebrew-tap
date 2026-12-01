@@ -1,13 +1,13 @@
 class Godlint < Formula
   desc "Deterministic code-policy engine for polyglot repositories"
   homepage "https://github.com/tomerwave/godlint"
-  version "0.13.0"
+  version "0.14.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/tomerwave/godlint/releases/download/v0.13.0/godlint-aarch64-apple-darwin.tar.gz"
-      sha256 "9a1ff8cd6c4908cd7ffbb24fa7179ab72d66e97b019962b7572d9c21c6def835"
+      url "https://github.com/tomerwave/godlint/releases/download/v0.14.0/godlint-aarch64-apple-darwin.tar.gz"
+      sha256 "0baf4266d26901640c3957c2725b72d505932285b15e51b6ca554eeea11705e5"
 
       define_method(:install) do
         bin.install "godlint"
@@ -15,8 +15,8 @@ class Godlint < Formula
     end
 
     if Hardware::CPU.intel?
-      url "https://github.com/tomerwave/godlint/releases/download/v0.13.0/godlint-x86_64-apple-darwin.tar.gz"
-      sha256 "dd5105ac5d4e3f39fbd8256460e4101c0a011046fa9d0fb9cf79137aab85d389"
+      url "https://github.com/tomerwave/godlint/releases/download/v0.14.0/godlint-x86_64-apple-darwin.tar.gz"
+      sha256 "f7fbce9074ea1251a3b57c4830c42d90366c80f018ac948d786d7a66e2a9dede"
 
       define_method(:install) do
         bin.install "godlint"
